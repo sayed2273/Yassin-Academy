@@ -1,0 +1,124 @@
+/* تنسيقات عامة للخطوط والخلفية */
+body {
+    font-family: 'Cairo', sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+    line-height: 1.8;
+}
+
+/* من نحن */
+.about-section {
+    background-color: #fff;
+    padding: 40px 20px;
+    margin: 40px auto;
+    max-width: 900px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.05);
+    border-radius: 8px;
+}
+
+.about-section h2 {
+    font-size: 1.8rem;
+    color: #731508;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 5px;
+}
+
+.about-section p {
+    font-size: 1.6rem;
+    color: #444;
+}
+
+/* الرؤية والرسالة */
+.vision-mission {
+    background-color: #fff;
+    padding: 30px 20px;
+    margin: 30px auto;
+    max-width: 900px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.04);
+    border-radius: 8px;
+}
+
+.vision-mission h2 {
+    font-size: 1.8rem;
+    color: #731508;
+    margin-bottom: 15px;
+}
+
+.vision-mission h3 {
+    font-size: 1.8rem;
+    color: #731508;
+    margin-top: 15px;
+}
+
+.vision-mission p {
+    font-size: 1.6rem;
+    color: #444;
+}
+
+/* الأهداف */
+.goals {
+    background-color: #fff;
+    padding: 30px 20px;
+    margin: 30px auto;
+    max-width: 900px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.04);
+    border-radius: 8px;
+}
+
+.goals h2 {
+    font-size: 1.6rem;
+    color: #731508;
+    margin-bottom: 15px;
+}
+
+.goals ul {
+    padding-right: 20px;
+    list-style-type: disc;
+}
+
+.goals li {
+    margin-bottom: 10px;
+    font-size: 1.6rem;
+    color: #333;
+}
+
+/* البرامج */
+.programs {
+    background-color: #fff;
+    padding: 30px 20px;
+    margin: 30px auto;
+    max-width: 900px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.04);
+    border-radius: 8px;
+}
+
+.programs h2 {
+    font-size: 1.6rem;
+    color: #731508;
+    margin-bottom: 15px;
+}
+
+.programs ul {
+    padding-right: 20px;
+    list-style-type: disc;
+}
+
+.programs li {
+    margin-bottom: 10px;
+    font-size: 1.6rem;
+    color: #333;
+}
+
+/* الدعوة الأخيرة CTA */
+.cta {
+    text-align: center;
+    font-size: 1.6rem;
+    font-weight: bold;
+    color: #731508;
+    margin: 40px auto;
+    background-color: #e9f7f0;
+    padding: 25px;
+    border-radius: 8px;
+    max-width: 850px;
+}
